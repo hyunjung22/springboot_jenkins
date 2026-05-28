@@ -1,0 +1,19 @@
+package com.mysite.sbb;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+@Controller
+public class MainController {
+	@GetMapping("/index")
+	@ResponseBody
+	public String index() {
+		return "메뚜기월드에 오신 걸 환영합니다.";
+	}
+	
+	@GetMapping("/")
+	public String root() {
+		return "redirect:/question/list";
+	}
+}

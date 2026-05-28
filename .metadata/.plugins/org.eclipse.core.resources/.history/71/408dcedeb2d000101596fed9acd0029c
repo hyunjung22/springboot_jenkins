@@ -1,0 +1,81 @@
+2025-12-03 14:45:50 [restartedMain] INFO  com.visionai.VisionAiApplication - Starting VisionAiApplication using Java 17.0.12 with PID 22636 (D:\project\Hana-view v1.1_JavaSource\target\classes started by USER in D:\project\Hana-view v1.1_JavaSource)
+2025-12-03 14:45:50 [restartedMain] DEBUG com.visionai.VisionAiApplication - Running with Spring Boot v3.3.0, Spring v6.1.8
+2025-12-03 14:45:50 [restartedMain] INFO  com.visionai.VisionAiApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 14:45:50 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-03 14:45:50 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-03 14:45:51 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8090 (http)
+2025-12-03 14:45:51 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 14:45:51 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.24]
+2025-12-03 14:45:51 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring embedded WebApplicationContext
+2025-12-03 14:45:51 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1235 ms
+2025-12-03 14:45:52 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-12-03 14:45:52 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4981494b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@705dd6a4, org.springframework.security.web.context.SecurityContextHolderFilter@57c51748, org.springframework.security.web.header.HeaderWriterFilter@7d4c078e, org.springframework.web.filter.CorsFilter@851e1cd, org.springframework.security.web.authentication.logout.LogoutFilter@68517bab, org.springframework.security.web.session.ConcurrentSessionFilter@5200bd00, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1efd0862, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6c26cf95, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@35ebcbc, org.springframework.security.web.session.SessionManagementFilter@653254e5, org.springframework.security.web.access.ExceptionTranslationFilter@692019a4, org.springframework.security.web.access.intercept.AuthorizationFilter@11dd352f]
+2025-12-03 14:45:52 [restartedMain] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@51239deb
+2025-12-03 14:45:53 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-03 14:45:53 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8090 (http) with context path '/visionai'
+2025-12-03 14:45:53 [restartedMain] INFO  com.visionai.VisionAiApplication - Started VisionAiApplication in 3.104 seconds (process running for 4.047)
+2025-12-03 14:48:33 [http-nio-8090-exec-9] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 14:48:33 [http-nio-8090-exec-9] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 14:48:33 [http-nio-8090-exec-9] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-03 15:00:57 [RMI TCP Connection(23)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 15:37:45 [restartedMain] INFO  com.visionai.VisionAiApplication - Starting VisionAiApplication using Java 17.0.12 with PID 12640 (D:\project\Hana-view v1.1_JavaSource\target\classes started by USER in D:\project\Hana-view v1.1_JavaSource)
+2025-12-03 15:37:45 [restartedMain] DEBUG com.visionai.VisionAiApplication - Running with Spring Boot v3.3.0, Spring v6.1.8
+2025-12-03 15:37:45 [restartedMain] INFO  com.visionai.VisionAiApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 15:37:46 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-03 15:37:46 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-03 15:37:47 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8090 (http)
+2025-12-03 15:37:47 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 15:37:47 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.24]
+2025-12-03 15:37:47 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring embedded WebApplicationContext
+2025-12-03 15:37:47 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1663 ms
+2025-12-03 15:37:48 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-12-03 15:37:48 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7d396241, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@31579430, org.springframework.security.web.context.SecurityContextHolderFilter@154553e9, org.springframework.security.web.header.HeaderWriterFilter@7b64fa06, org.springframework.web.filter.CorsFilter@7526cbf, org.springframework.security.web.authentication.logout.LogoutFilter@d80178d, org.springframework.security.web.session.ConcurrentSessionFilter@7c6ad032, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@17d15ec3, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6e2c5510, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@55618b6f, org.springframework.security.web.session.SessionManagementFilter@1992dc39, org.springframework.security.web.access.ExceptionTranslationFilter@335f3cd8, org.springframework.security.web.access.intercept.AuthorizationFilter@72588d68]
+2025-12-03 15:37:49 [restartedMain] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@19ef6e82
+2025-12-03 15:37:49 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-03 15:37:49 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8090 (http) with context path '/visionai'
+2025-12-03 15:37:49 [restartedMain] INFO  com.visionai.VisionAiApplication - Started VisionAiApplication in 3.758 seconds (process running for 4.609)
+2025-12-03 16:16:47 [http-nio-8090-exec-2] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 16:16:47 [http-nio-8090-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 16:16:47 [http-nio-8090-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-12-03 16:16:48 [http-nio-8090-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 16:16:48 [http-nio-8090-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.mariadb.jdbc.Connection@50e80f5e
+2025-12-03 16:16:48 [http-nio-8090-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 16:16:48 [http-nio-8090-exec-2] WARN  o.m.jdbc.message.server.ErrorPacket - Error: 1305-42000: PROCEDURE visionai.u1_select_userinfo does not exist
+2025-12-03 16:16:58 [RMI TCP Connection(48)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 16:16:58 [RMI TCP Connection(48)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 16:16:58 [RMI TCP Connection(48)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-04 10:32:49 [restartedMain] INFO  com.visionai.VisionAiApplication - Starting VisionAiApplication using Java 17.0.12 with PID 3344 (D:\visionai\visionai-system\target\classes started by hyunjeong in D:\visionai\visionai-system)
+2025-12-04 10:32:49 [restartedMain] DEBUG com.visionai.VisionAiApplication - Running with Spring Boot v3.3.0, Spring v6.1.8
+2025-12-04 10:32:49 [restartedMain] INFO  com.visionai.VisionAiApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-04 10:32:49 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-04 10:32:49 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8090 (http)
+2025-12-04 10:32:50 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-04 10:32:50 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.24]
+2025-12-04 10:32:50 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring embedded WebApplicationContext
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 650 ms
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@265bda58, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@58170a9f, org.springframework.security.web.context.SecurityContextHolderFilter@4fa5384b, org.springframework.security.web.header.HeaderWriterFilter@51689e2d, org.springframework.web.filter.CorsFilter@5138d81d, org.springframework.security.web.authentication.logout.LogoutFilter@5a6de4eb, org.springframework.security.web.session.ConcurrentSessionFilter@7a8804e5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@35e4c786, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3472df5e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5862ac18, org.springframework.security.web.session.SessionManagementFilter@49a4b93c, org.springframework.security.web.access.ExceptionTranslationFilter@d4fac54, org.springframework.security.web.access.intercept.AuthorizationFilter@659d976f]
+2025-12-04 10:32:50 [restartedMain] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@677b431d
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-04 10:32:50 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8090 (http) with context path '/visionai'
+2025-12-04 10:32:50 [restartedMain] INFO  com.visionai.VisionAiApplication - Started VisionAiApplication in 1.507 seconds (process running for 1.805)
+2025-12-04 10:32:59 [http-nio-8090-exec-2] INFO  o.a.c.c.C.[.[localhost].[/visionai] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-04 10:32:59 [http-nio-8090-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-04 10:32:59 [http-nio-8090-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-04 10:33:01 [http-nio-8090-exec-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-04 10:33:01 [http-nio-8090-exec-7] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.mariadb.jdbc.Connection@35a76841
+2025-12-04 10:33:01 [http-nio-8090-exec-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-04 10:33:03 [http-nio-8090-exec-3] INFO  com.visionai.service.AdminService - 감사로그 조회 시작 - limit: 10, offset: 0
+2025-12-04 10:33:03 [http-nio-8090-exec-3] INFO  com.visionai.service.AdminService - params after selectAuditLog: {inspectionId=null, offset=0, endDate=null, userAccount=null, limit=10, activityType=null, totalCount=3, startDate=null}
+2025-12-04 10:33:03 [http-nio-8090-exec-3] INFO  com.visionai.service.AdminService - totalCount from params: 3
+2025-12-04 10:33:03 [http-nio-8090-exec-3] INFO  com.visionai.service.AdminService - totalCountObj: 3, type: class java.lang.Integer
+2025-12-04 10:33:03 [http-nio-8090-exec-3] INFO  com.visionai.service.AdminService - 최종 totalCount: 3
+2025-12-04 10:39:07 [http-nio-8090-exec-6] INFO  com.visionai.service.AdminService - 감사로그 조회 시작 - limit: 10, offset: 0
+2025-12-04 10:39:07 [http-nio-8090-exec-6] INFO  com.visionai.service.AdminService - params after selectAuditLog: {inspectionId=null, offset=0, endDate=null, userAccount=null, limit=10, activityType=null, totalCount=4, startDate=null}
+2025-12-04 10:39:07 [http-nio-8090-exec-6] INFO  com.visionai.service.AdminService - totalCount from params: 4
+2025-12-04 10:39:07 [http-nio-8090-exec-6] INFO  com.visionai.service.AdminService - totalCountObj: 4, type: class java.lang.Integer
+2025-12-04 10:39:07 [http-nio-8090-exec-6] INFO  com.visionai.service.AdminService - 최종 totalCount: 4
+2025-12-04 10:39:38 [RMI TCP Connection(16)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-04 10:39:38 [RMI TCP Connection(16)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-04 10:39:38 [RMI TCP Connection(16)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
